@@ -7,48 +7,16 @@
 body {
   font-family: "Roboto", sans-serif;
   background: linear-gradient(351deg, rgb(129, 74, 111), rgba(129, 74, 111, 0.43));
-  min-height: 100vh;
   color: #fff;
-  line-height: 1.5;
-  padding: 2rem;
+
+
 }
 
-/* ===========================
-   HEADER
-=========================== */
 header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 1rem 2rem;
+  position: static;
 }
 
-#site-logo {
-  width: 10rem;
-  height: 10rem;
-  border-radius: 0.5rem;
-}
 
-nav {
-  display: flex;
-  gap: 1rem;
-}
-
-nav .nav-item {
-  text-decoration: none;
-  font-family: "Titillium Web", sans-serif;
-  font-size: 1.5rem;
-  padding: 0.5rem 1rem;
-  border-radius: 0.5rem;
-  background-color: rgba(255, 228, 196, 0.25);
-  color: rgb(129, 74, 111);
-  transition: 0.3s;
-}
-
-nav .nav-item:hover {
-  background-color: rgba(255, 228, 196, 0.4);
-  color: rgba(129, 74, 111, 0.85);
-}
 
 /* ===========================
    FORMULARIO
